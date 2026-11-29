@@ -1,0 +1,20 @@
+CrateDB security testing results
+
+osv-scanner 2.7.1
+Baseline commit 79b47138b2 (Jackson 2.22.2)
+After the upgrade to Jackson 2.22.3
+
+Scan            Module     Libraries   Advisories
+Baseline        server            52            4
+Baseline        app               75            4
+After upgrade   server            52            0
+After upgrade   app               75            0
+
+Scanner exit codes  Baseline 1 | After upgrade 0
+
+Baseline advisories (the same four in both modules)
+jackson-core  CVE-2026-89407, CVE-2026-89425
+jackson-databind  CVE-2026-91776, CVE-2026-91777
+
+Jackson checks after the upgrade (Maven output)
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0

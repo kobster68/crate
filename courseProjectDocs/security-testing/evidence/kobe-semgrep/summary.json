@@ -1,0 +1,10 @@
+{
+  "semgrep_version": "1.187.0",
+  "source_commit": "958645f8cea6370d717a54b861cc6f8405e3fd11",
+  "files_scanned": 3609,
+  "findings": 1,
+  "errors": 0,
+  "exit_code": 0,
+  "ruleset_sha256": "4783ea9467af8baeb9d38cc9537dfe60bde84f4347f200e818011761dfe27b49",
+  "matches_registry_locations": true
+}

@@ -1,0 +1,2 @@
+Fatal error: exception Unix.Unix_error(Unix.EACCES, "socketpair", "")
+Raised by primitive operation at Lwt_unix.event_notifications in file "src/unix/lwt_unix.cppo.ml", line 2193, characters 54-76
